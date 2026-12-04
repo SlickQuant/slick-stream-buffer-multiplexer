@@ -3,15 +3,15 @@
 cmake_minimum_required(VERSION 3.21)
 
 project(slick-stream-buffer-multiplexer
-        VERSION 2.2.0
+        VERSION 2.2.1
         DESCRIPTION "A C++ lock-free MPMC byte stream buffer multiplexer"
         LANGUAGES CXX)
 
 # Options:
 option(BUILD_SLICK_STREAM_BUFFER_MULTIPLEXER_TESTS "Build tests" ${PROJECT_IS_TOP_LEVEL})
 
-set(SLICK_STREAM_BUFFER_MIN_VERSION 2.1.0)
-set(SLICK_QUEUE_MIN_VERSION 2.3.0)
+set(SLICK_STREAM_BUFFER_MIN_VERSION 2.1.1)
+set(SLICK_QUEUE_MIN_VERSION 2.5.0)
 
 find_package(slick-stream-buffer ${SLICK_STREAM_BUFFER_MIN_VERSION} CONFIG QUIET)
 

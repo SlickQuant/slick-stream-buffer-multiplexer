@@ -75,8 +75,8 @@ zero-copy view directly into it.
 
 - C++20 compatible compiler
 - CMake 3.21 or newer
-- [slick-stream-buffer](https://github.com/SlickQuant/slick-stream-buffer) >= 2.1.0 and
-  [slick-queue](https://github.com/SlickQuant/slick-queue) >= 2.3.0 (fetched automatically when
+- [slick-stream-buffer](https://github.com/SlickQuant/slick-stream-buffer) >= 2.1.1 and
+  [slick-queue](https://github.com/SlickQuant/slick-queue) >= 2.5.0 (fetched automatically when
   not installed). Both are required: this library is built on their traits-based configuration,
   and from v2.1.0 on their shared-memory lifetime - see [Segment lifetime](#segment-lifetime).
 
@@ -97,7 +97,7 @@ set(BUILD_SLICK_STREAM_BUFFER_MULTIPLEXER_TESTS OFF CACHE BOOL "" FORCE)
 FetchContent_Declare(
     slick-stream-buffer-multiplexer
     GIT_REPOSITORY https://github.com/SlickQuant/slick-stream-buffer-multiplexer.git
-    GIT_TAG v2.2.0 # See https://github.com/SlickQuant/slick-stream-buffer-multiplexer/releases for latest version
+    GIT_TAG v2.2.1 # See https://github.com/SlickQuant/slick-stream-buffer-multiplexer/releases for latest version
 )
 FetchContent_MakeAvailable(slick-stream-buffer-multiplexer)
 

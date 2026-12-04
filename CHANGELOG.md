@@ -2,6 +2,26 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.2.1] - 2026-12-03
+
+Tracks the slick-stream-buffer v2.1.1 and slick-queue v2.5.0 releases. No code here changed; the
+fix below arrives through the raised floors.
+
+### Fixed
+
+- Creating a named shared-memory segment works again on Windows x86, both for the shared record
+  queue and for a producer's `stream_buffer` or queue. slick-stream-buffer 2.1.1 pins slick-shm
+  0.1.7, which no longer shifts a 32-bit `size_t` by 32 when it splits the size for
+  `CreateFileMapping()`.
+
+### Changed
+
+- Requires slick-stream-buffer >= 2.1.1 and slick-queue >= 2.5.0 (were 2.1.0 and 2.3.0), in the
+  build's `find_package()` / `FetchContent` pins and in the installed config's `find_dependency()`
+  calls.
+- slick-queue 2.4.0+ rejects a `slick::spsc_queue` segment with its own error, so a record queue
+  or queue producer name that collides with one now fails with that error.
+
 ## [2.2.0] - 2026-10-14
 
 Adds a second kind of producer: a `slick::queue<uint8_t>` byte queue, merged into the same
